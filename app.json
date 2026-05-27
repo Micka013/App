@@ -13,6 +13,7 @@
       }
     },
     "android": {
+      "package": "com.micka013.weatherapp",
       "adaptiveIcon": {
         "backgroundColor": "#1a6bca",
         "foregroundImage": "./assets/android-icon-foreground.png",
